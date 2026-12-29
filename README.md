@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/p5-any/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/p5-any/actions)
 # NAME
 
 any - It's new $module
